@@ -2,7 +2,7 @@
 
 **Full-stack AI product builder.** I pick problems worth solving, build real products for them, put them in front of real users, and ship, with AI coding agents as my primary tool.
 
-I'm the founder of [Sundae](https://sundaeplanner.com), an AI-guided weekly planner, and I study product management at BYU's Marriott School of Business.
+I'm the founder of [Sundae](https://sundaeplanner.com), an AI-guided weekly planner, and I study strategy at BYU's Marriott School of Business.
 
 ## The six builder skills I work across
 
